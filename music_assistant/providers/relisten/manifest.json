@@ -1,0 +1,10 @@
+{
+  "type": "music",
+  "domain": "relisten",
+  "name": "Relisten.net",
+  "description": "Access to live concert recordings from Relisten.net",
+  "codeowners": ["@music-assistant"],
+  "requirements": ["aiohttp>=3.8.0"],
+  "documentation": "https://music-assistant.io/music-providers/relisten/",
+  "icon": "mdi:music-note"
+}
